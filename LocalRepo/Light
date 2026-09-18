@@ -1,9 +1,33 @@
-light=input('light:')
-if(light=='red'):
-  print('stop')
-elif(light=='yellow'):
+"""
+Traffic Light Control System
+
+This module simulates a basic traffic light system that responds to user input.
+It accepts a traffic light color and outputs the appropriate action for drivers.
+
+Supported colors:
+    - red: Stop
+    - yellow: Look/Caution
+    - green: Go
+    - any other input: Error state
+
+Example:
+    >>> light = 'green'
+    >>> # Output: go
+"""
+
+# Prompt user to input the current traffic light color
+light = input('light: ')
+
+# Check the input color and output the corresponding action
+if light == 'red':
+    # Red light means stop
+    print('stop')
+elif light == 'yellow':
+    # Yellow light means look (caution) before proceeding
     print('look')
-elif(light=='green'):
+elif light == 'green':
+    # Green light means proceed
     print('go')
 else:
-   print('light is broken')
+    # Handle invalid input
+    print('light is broken')
